@@ -1,0 +1,13 @@
+{
+  "shots": [
+    { "file": "01-cover.jpg",
+      "caption": "En route to Veyra Prime with two worlds charted" },
+    { "file": "02-scan.jpg",
+      "caption": "Scanning Veyra Prime — the survey ring in progress" },
+    { "file": "03-kestrel.jpg",
+      "caption": "Beside the ringed gas giant Kestrel after its survey" },
+    { "file": "04-complete.jpg",
+      "caption": "Survey complete — all six worlds charted, final score" }
+  ]
+}
+
