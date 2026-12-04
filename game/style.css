@@ -1,0 +1,22 @@
+/* Starlight Cartographer — page chrome around the game canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060f;
+  height: 100%;
+  overflow: hidden;
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #dfe8ff;
+canvas {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  background: #000;
+}
+
